@@ -1,6 +1,9 @@
 ## **Experimenting With Circuits**
 
-Assignment: Complete at least 20 of the exercises in the electronic kit guidebook
+Assignment: Complete at least 20 of the exercises in the electronic kit guidebook 
+
+
+
 Question #1) Describe what each component does. Capacitor, transitor, resistor, LED, diode, potentiometer, breadboard, multimeter and switch? 
 Capacitor: 
 Transistor:
