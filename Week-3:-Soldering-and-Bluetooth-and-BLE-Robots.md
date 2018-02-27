@@ -1,6 +1,11 @@
 ## **SOLDERING**
 ### Assignment 1: Assemble the Voice Controller
-Question) Using the schematic, explain how the voice changer works electronically. Make sure you use the correct electronics terms when describing what is happening in the circuit
+
+Our task was to design a voice controller which LEDs light up as it detects noise. The schematic is as shown below: 
+
+
+Question) Using the schematic, explain how the voice changer works electronically. Make sure you use the correct electronics terms when describing what is happening in the circuit?
+* The photoresistor and thermoresistor detect light and temperature by the change in resistance which impacts the voltage in the integrated circuits. These voltages then translates into the integrated circuit which calculates the value for brightness and temperature accordingly.
 
 
 ### Assignment 2: Clock with Temperature and Light Control
