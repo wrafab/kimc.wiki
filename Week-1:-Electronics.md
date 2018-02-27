@@ -1,6 +1,6 @@
 ## **Experimenting With Circuits**
 
-Assignment: Complete at least 20 of the exercises in the electronic kit guidebook 
+### Assignment: Complete at least 20 of the exercises in the electronic kit guidebook 
 
 
 
