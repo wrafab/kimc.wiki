@@ -38,4 +38,4 @@ Switch: device for making or breaking connection in the electric circuit
 Question 2) What is the difference between Voltage, Current, and Resistance? What is the difference between AC and DC? 
 * Difference between voltage, current, and resistance is that voltage is the difference in charge between two points, current is the "rate" of the charge flowing, and resistance is material's tendency to resist the flow of change (current)
 
-* Difference between AC (Alternating Current) and DC (Direct Current) is that AC flows while changing direction whereas DC only flows in one direction 
+* Difference between AC (Alternating Current) and DC (Direct Current) is that AC flows while changing direction whereas DC only flows in one direction (from anode (+) to cathode (-))
