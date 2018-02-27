@@ -1,3 +1,8 @@
+**BLE ROBOT**
+Assignment: assemble and modify the robot that can perform Arduino skills, robotics and Bluetooth LE skills
+Question) Describe the rationale for the armor or weapon chosen for your robot
+
+**LED**
 Assignment 1: Assemble an Design Acrylic Edge Lit Sign
 Question) Describe the process of how the sign is illuminated and the LED strip works. Is the strip analog or addressable? How do you know? 
 
