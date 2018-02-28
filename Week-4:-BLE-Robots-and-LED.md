@@ -12,7 +12,7 @@ The robot was controlled using the adafruit BE application that we downloaded on
 ### Assignment 1: Assemble an Design Acrylic Edge Lit Sign
 Question) Describe the process of how the sign is illuminated and the LED strip works. Is the strip analog or addressable? How do you know? 
 
-The LED strip acts as a support and emits light to the acrylic sheet above. As some fragments of the acrylic was carved, the light came through the cut and reflected off, thus letting us see the carved region illuminate. The definition of analog is: continuously variable signal, and addressable: relating to a memory unit in which all locations can be separately accessed by a particular program. We can know from this definition that the LED strip is analog as it works as a function with two options to turn it on or off and is a continuous variable signal. 
+The LED strip acts as a support and emits light to the acrylic sheet above. As some fragments of the acrylic was carved, the light came through the cut and reflected off, thus letting us see the carved region illuminate. The definition of analog is: continuous variable signal, and addressable: relating to a memory unit in which all locations can be separately accessed by a particular program. We can know from this definition that the LED strip is analog as it works as a function with two options to turn it on or off and is a continuous variable signal. 
 
 
 
