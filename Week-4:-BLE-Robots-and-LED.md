@@ -19,10 +19,10 @@ The LED strip acts as a support and emits light to the acrylic sheet above. As s
 ### Assignment 2: Animation Necklace
 Questions)
 #1) Describe how a 8x8 LED matrix works. What is a common row anode and common row cathode?
-* 
+* The common row anode and cathode serve as power source for the LED, and are located at polar sides of the board. 
 
 #2) What is a bootladder and why is it important in the process of using the Gemma microprocessor?
-
+* 
 ### Assignment 3: Bluetooth Controlled Goggles
 Question) 
 #1) Describe how the goggles work in your portfolio. What are NeoPixel rings and how do they work?
