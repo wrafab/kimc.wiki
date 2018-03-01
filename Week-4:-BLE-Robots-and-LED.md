@@ -29,4 +29,12 @@ Question)
  
 ### Assignment 4: RGB LED Sound and Music Visualizer and Addressable LED Strips
 
+
+X 
+
+
 ### Assignment 5: LED Matrix and 7 Segment Displays
+
+X
+
+
