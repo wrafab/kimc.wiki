@@ -39,3 +39,23 @@ Question 2) What is the difference between Voltage, Current, and Resistance? Wha
 * Difference between voltage, current, and resistance is that voltage is the difference in charge between two points, current is the "rate" of the charge flowing, and resistance is material's tendency to resist the flow of change (current)
 
 * Difference between AC (Alternating Current) and DC (Direct Current) is that AC flows while changing direction whereas DC only flows in one direction (from anode (+) to cathode (-))
+
+
+ARDUINO PROJECTS:
+
+[Speaker](https://github.com/wrafab/kimc/blob/master/speaker.png)
+
+
+[Diode](https://github.com/wrafab/kimc/blob/master/Diode.png)
+
+
+[Blinking LED](https://github.com/wrafab/kimc/blob/master/blinking%20led.jpeg)
+
+
+[Transistor](https://github.com/wrafab/kimc/blob/master/Transistor.png)
+
+
+[Resistor](https://github.com/wrafab/kimc/blob/master/Resistor.png)
+
+
+[Push Button](https://github.com/wrafab/kimc/blob/master/Push%20Button.png)
