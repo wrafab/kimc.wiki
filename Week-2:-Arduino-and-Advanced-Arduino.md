@@ -23,4 +23,4 @@ ARDUINO PROJECT:
 
 [Piezo Element](https://github.com/wrafab/kimc/blob/master/Piezo%20element.jpeg)
 
-* *lost a picture for my third project* 
+* * picture lost for my third project *
