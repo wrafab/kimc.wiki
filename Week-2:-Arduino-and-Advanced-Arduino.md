@@ -18,3 +18,8 @@ SPARKFUN PROJECT:
 
 ARDUINO PROJECT: 
 
+[LED](https://github.com/wrafab/kimc/blob/master/LED.jpeg)
+
+
+[Piezo Element](https://github.com/wrafab/kimc/blob/master/Piezo%20element.jpeg)
+
