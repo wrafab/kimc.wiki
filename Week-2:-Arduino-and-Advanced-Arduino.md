@@ -7,6 +7,10 @@ This week, we assembled the Sparkfun Inventors Kit to learn about arduino, physi
 
 SPARKFUN PROJECT:
 
+
+[Smart Switch](https://github.com/wrafab/kimc/blob/master/sparkfun%201.png)
+
+
 [Motion Alarm](https://github.com/wrafab/kimc/blob/master/sparkfun%202.jpeg)
 
 
