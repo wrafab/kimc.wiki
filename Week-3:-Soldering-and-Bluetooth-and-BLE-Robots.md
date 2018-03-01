@@ -1,11 +1,14 @@
 ## **SOLDERING**
 ### Assignment 1: Assemble the Voice Controller
 
-Our task was to design a voice controller which LEDs light up as it detects noise. The schematic is as shown below: 
-
+Our task was to design a voice controller which LEDs light up as it detects noise. 
 
 Question) Using the schematic, explain how the voice changer works electronically. Make sure you use the correct electronics terms when describing what is happening in the circuit?
 * The photoresistor and thermoresistor detect light and temperature by the change in resistance which impacts the voltage in the integrated circuits. These voltages then translates into the integrated circuit which calculates the value for brightness and temperature accordingly.
+
+
+[Voice Controller](https://github.com/wrafab/kimc/blob/master/voice.png)
+
 
 
 ### Assignment 2: Clock with Temperature and Light Control
@@ -19,3 +22,4 @@ Question #2) What is an integrated circuit and explain how it works in this elec
 
 ### Assignment 3: Surface Mount Soldering 
 Question #1) Discuss how you overcame the frustrations of soldering SMD components
+
