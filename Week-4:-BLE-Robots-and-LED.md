@@ -40,6 +40,9 @@ Questions)
 Question) 
 #1) Describe how the goggles work in your portfolio. What are NeoPixel rings and how do they work?
  
+NOT COMPLETE ... yet
+
+
 ### Assignment 4: RGB LED Sound and Music Visualizer and Addressable LED Strips
 
 
