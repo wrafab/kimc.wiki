@@ -13,5 +13,9 @@ Question #1) What function does the photo-resistor and thermistor play in the ci
 Question #2) What is an integrated circuit and explain how it works in this electronics project? 
 
 
+(X)
+
+
+
 ### Assignment 3: Surface Mount Soldering 
 Question #1) Discuss how you overcame the frustrations of soldering SMD components
