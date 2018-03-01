@@ -3,3 +3,18 @@
 
 
 This week, we assembled the Sparkfun Inventors Kit to learn about arduino, physical computing and controlling microcontrolelrs.
+
+
+SPARKFUN PROJECT:
+
+[Motion Alarm](https://github.com/wrafab/kimc/blob/master/sparkfun%202.jpeg)
+
+
+[Blinking LED](https://github.com/wrafab/kimc/blob/master/sparkfun%203.jpeg)
+
+
+[Potentiometer](https://github.com/wrafab/kimc/blob/master/sparkfun%204.jpeg)
+
+
+ARDUINO PROJECT: 
+
