@@ -5,7 +5,7 @@ Question) Describe the rationale for the armor or weapon chosen for your robot
 * Since my partner and I both were gone for the majority of this week, we didn't have a chance to collaborate on our robot armor design. I initially wanted to design a spiral robe for our robot, but after previewing it in the makerbot, I thought the unbalanced spiral was going to hinder the car from moving or tip itself over. Therefore, we just decided to keep the original design of the robot. 
 
 
-The robot was controlled using the adafruit BE application that we downloaded on our phone. It was really interesting to control these robots with the mini-controller on my phone. However, I thought if it had an option to control the speed of the robot or custom design the way it walks or runs, it would have been a much cooler robot! 
+* The robot was controlled using the adafruit BE application that we downloaded on our phone. It was really interesting to control these robots with the mini-controller on my phone. However, I thought if it had an option to control the speed of the robot or custom design the way it walks or runs, it would have been a much cooler robot! 
 
 
 [Front View ](https://github.com/wrafab/kimc/blob/master/robotfront.png)
