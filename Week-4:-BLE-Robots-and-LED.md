@@ -30,7 +30,7 @@ Questions)
 * The common row anode and cathode serve as power source for the LED, and are located at polar sides of the board. 
 
 #2) What is a bootladder and why is it important in the process of using the Gemma microprocessor?
-* 
+
 
 
 [Pendant](https://github.com/wrafab/kimc/blob/master/w2AN2.png)
