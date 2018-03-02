@@ -32,7 +32,7 @@ Questions)
 #2) What is a bootloader and why is it important in the process of using the Gemma microprocessor?
 
 
-* A bootloader is a program that runs in the microcontroller to be programmed. As it receives new program information externally via some communication means and writes that information to the program memory of the processor.
+* A bootloader is a program that runs in the microcontroller to be programmed. As it receives new program information externally via some communication means and writes that information to the program memory of the processor. Bootloaders are important when using the Gamma microprocessor because it is a phase preserving from interferometric processing. Multilook images are produced by time-domain averaging of the single look complex image samples. 
 
 
 [Pendant](https://github.com/wrafab/kimc/blob/master/w2AN2.png)
