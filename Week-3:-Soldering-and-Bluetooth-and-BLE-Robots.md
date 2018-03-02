@@ -24,4 +24,4 @@ Question #2) What is an integrated circuit and explain how it works in this elec
 Question #1) Discuss how you overcame the frustrations of soldering SMD components
 
 
-(X)
+* I completed this project, but didn't take a picture of it. (When I tried to take a picture of it recently, I couldn't find it. 😢) When I first received the board, I couldn't imagine myself soldering in those tiny spaces. However, when I started doing it, it was surprisingly not too frustrating and was in fact a little stress-relieving. 
