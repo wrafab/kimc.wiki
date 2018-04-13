@@ -6,7 +6,7 @@ Our task was to create an inlay cutting board using the CNC router. We used a pr
 [Grid Plan](https://github.com/wrafab/kimc/blob/master/grid.png)
 
 
-[Preview](https://github.com/wrafab/kimc/blob/master/doggie.png)
+[Board Preview](https://github.com/wrafab/kimc/blob/master/doggie.png)
 
 
 
