@@ -17,7 +17,7 @@ Our task was to create an inlay cutting board using the CNC router. We used a pr
 [Cutting Board](https://github.com/wrafab/kimc/blob/master/dogboard.png)
 
 
-* The third image is an actual board cut out! The board didn't cut completely through (😢) because I didn't set the cutting depth properly before printing. (I'm still satisfied with a cute puppy on the board) Also, in addition to setting the adequate cutting depth, we must also put a tab in order for the board to cut out neatly. 
+* The third image is an actual board cut out! The board didn't cut completely through (😢) because I didn't set the cutting depth properly before printing. (I'm still satisfied with a cute puppy on the board 🐕) Also, in addition to setting the adequate cutting depth, we must also put a tab in order for the board to cut out neatly. 
 
 
 ### Assignment 2: Sublimination Project
