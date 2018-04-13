@@ -3,5 +3,22 @@
 Our task was to create an inlay cutting board using the CNC router. We used a program on Easel to put designs on our boar and used a 6" x 12 x 1/2" Walnut board or a 6" x12" x1/16" Maple board. 
 
 
+[Grid Plan](https://github.com/wrafab/kimc/blob/master/grid.png)
+
+
+[Preview](https://github.com/wrafab/kimc/blob/master/doggie.png)
+
+
+
+* The first and second image are a grid-plan for my cutting board and a preview of how my board's going to look like. 
+
+
+
+[Cutting Board](https://github.com/wrafab/kimc/blob/master/dogboard.png)
+
+
+* The third image is an actual board cut out! The board didn't cut completely through (😢) because I didn't set the cutting depth properly before printing. (I'm still satisfied with a cute puppy on the board)
+
+
 ### Assignment 2: Sublimination Project
 
