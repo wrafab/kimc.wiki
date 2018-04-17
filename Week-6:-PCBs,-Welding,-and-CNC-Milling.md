@@ -24,6 +24,9 @@ Our task was to create an inlay cutting board using the CNC router. We used a pr
 ### Assignment 2: Sublimination Project
 
 
-x
+x Our task was to sublimate objects such as a mug, etc. Sublimation allows one to print high quality digital images on a huge variety of items made of any material that is treated or coated or made of polyester. (more information could be found at: http://dyetrans.com/why_sublimation)
+
+
+
 
 
