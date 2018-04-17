@@ -1,5 +1,18 @@
 ## **CNC Milling**
-### Assignment 1: CNC Cutting Board
+
+
+### Assignment 1: Welding
+
+
+x 
+
+
+### Assignment 2: CNC Router
+Our task was to create a sign using the CNC router. (I wasn't here for this but hopefully will make it up soon)
+
+
+
+### Assignment 3: CNC Cutting Board
 Our task was to create an inlay cutting board using the CNC router. We used a program on Easel to put designs on our boar and used a 6" x 12 x 1/2" Walnut board or a 6" x12" x1/16" Maple board. 
 
 
@@ -21,7 +34,7 @@ Our task was to create an inlay cutting board using the CNC router. We used a pr
 
 
 
-### Assignment 2: Sublimination Project
+### Assignment 4: Sublimination Project
 
 
 * Our task was to sublimate objects such as a mug, etc. Sublimation allows one to print high quality digital images on a huge variety of items made of any material that is treated or coated or made of polyester. (more information could be found at: http://dyetrans.com/why_sublimation)
