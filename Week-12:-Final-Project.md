@@ -8,6 +8,8 @@ A: We spent around 6-7 class periods to work on the project, but Ran continued w
 
 
 Question 3) What settings and configurations did you use on each machine.
+
+
 A: 
 
 
