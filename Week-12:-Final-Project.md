@@ -1,9 +1,13 @@
 ## Final Project: Food Computer 
 
 Question 1) What equipment and materials did you use to create the project? 
+
+
 A: All the materials used can be found in the link labeled "materials list" under Question 6.
 
 Question 2) How much time did you spend working on the project?
+
+
 A: We spent around 6-7 class periods to work on the project, but Ran continued working on it during his free periods.
 
 
