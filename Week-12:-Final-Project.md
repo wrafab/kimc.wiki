@@ -38,3 +38,4 @@ After we were done with assembling everything, we installed the food computer fi
 When we opened the food computer after a day, we were a little disappointed to find out that nothing had changed. However, in the next few days, we noticed there was a sprout coming out! It was really interesting to see the plant grow out in an artificial setting, especially in the one controlled solely by the computer. If we had more time (and if we were coming back next year), I would have liked to plant fruits or flowers also! 
 
 
+Overall, I really enjoyed doing this project because I could never imagine building a food computer in real life! Especially, I can't even express my feelings when I first saw the plant germinate. :)
