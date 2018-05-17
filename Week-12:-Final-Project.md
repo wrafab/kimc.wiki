@@ -1,28 +1,28 @@
 ## Final Project: Food Computer 
 
-What equipment and materials did you use to create the project? 
+Question 1) What equipment and materials did you use to create the project? 
+All the materials used can be found in the link labeled "material list" in #
 
-
-How much time did you spend working on the project?
-
-
-
-What settings and configurations did you use on each machine.
+Question 2) How much time did you spend working on the project?
 
 
 
-Q: What did you learn from this project?
+Question 3) What settings and configurations did you use on each machine.
+
+
+
+Question 4) What did you learn from this project?
 
 
 A: After we were done with configuring the machines, we learned of some areas of improvements. First of all, we noticed the the circles we engraved on the plastic lid was not big enough for the pot to sink through. This led the roots of the plants to not absorb enough water and thus led some to dry out. Therefore, we decided to enlarge the holes by cutting the sides of the circles, which helped the plant to sink to an appropriate level. 
 
 
-Q: How much time did you spend working on the project? 
+Question 5) How much time did you spend working on the project? 
 
 A: We worked on this project for approximately 5-6 classes but Ran also worked on it during his free time. 
 
 
-Q: Please document each step of your project including photographs and include ALL project files.
+Question 6) Please document each step of your project including photographs and include ALL project files.
 
 
 A: When we first decided to do the project, we were all excited about the idea of building a "food computer" that could grow actual crops. We checked out the materials we needed for building the project which could be found here: [Material List](https://docs.google.com/spreadsheets/d/11uVNtVRwgM3ghLS6GWti2Bnrr1LLZmgzxPSaRIAi854/edit#gid=604250691) 
