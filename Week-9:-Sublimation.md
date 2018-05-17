@@ -12,6 +12,6 @@ Our task this week was to sublimate a product we choose to. I chose to print out
 
 3. picture of waterbottle
 
-This is the picture of my final product! 👍 
+This is the picture of my final product!
 
 
