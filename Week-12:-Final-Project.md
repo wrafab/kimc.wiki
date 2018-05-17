@@ -1,7 +1,7 @@
 ## Final Project: Food Computer 
 
 Question 1) What equipment and materials did you use to create the project? 
-A: All the materials used can be found in the link labeled "material list" under Question 6.
+A: All the materials used can be found in the link labeled "materials list" under Question 6.
 
 Question 2) How much time did you spend working on the project?
 A: We spent around 6-7 class periods to work on the project, but Ran continued working on it during his free periods.
@@ -20,7 +20,7 @@ A: After we were done with configuring the machines, we learned of some areas of
 Question 6) Please document each step of your project including photographs and include ALL project files.
 
 
-A: When we first decided to do the project, we were all excited about the idea of building a "food computer" that could grow actual crops. We checked out the materials we needed for building the project which could be found here: [Material List](https://docs.google.com/spreadsheets/d/11uVNtVRwgM3ghLS6GWti2Bnrr1LLZmgzxPSaRIAi854/edit#gid=604250691) 
+A: When we first decided to do the project, we were all excited about the idea of building a "food computer" that could grow actual crops. We checked out the materials we needed for building the project which could be found here: [Materials List](https://docs.google.com/spreadsheets/d/11uVNtVRwgM3ghLS6GWti2Bnrr1LLZmgzxPSaRIAi854/edit#gid=604250691) 
 
 
 After preparing all the materials we need, we decided to first drill six holes on the two plastic lids for the pots to fit in. Then, we cut out the PVC Sections which would serve as the pillar structures. Upon assembling the PVC Sections, we surrounded the figure with Myler and secured it using zip-ties. After this, we put all the remaining pieces into place: the temperature sensor, fan, arduino, lightbuilb, waterpump and etc. 
